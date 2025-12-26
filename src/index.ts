@@ -6,7 +6,7 @@ const PORT = 3000;
 app.use(express.json());
 
 app.get("/", (_req, res) => {
-  res.send("🚀 Express + TypeScript running on Node 24!");
+  res.send("🚀 Welcome to server");
 });
 
 app.listen(PORT, () => {
